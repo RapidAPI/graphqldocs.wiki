@@ -1,0 +1,2 @@
+- 00 guide getting started
+- 01 guide authentication
